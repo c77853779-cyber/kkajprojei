@@ -1,0 +1,3 @@
+Teste de sincronizacao Lovable
+
+Se este arquivo aparecer no projeto conectado ao Lovable, a sincronizacao do GitHub esta funcionando.
